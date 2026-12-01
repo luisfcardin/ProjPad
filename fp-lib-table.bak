@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "random-keyboard-parts") (type "KiCad") (uri "${KIPRJMOD}/random-keyboard-parts.pretty") (options "") (descr ""))
+	(lib (name "MX_Alps_Hybrid") (type "KiCad") (uri "${KIPRJMOD}/MX_Alps_Hybrid/MX_Alps_Hybrid.pretty") (options "") (descr ""))
+	(lib (name "202003370_XIAO_RP2040_v1.3_SCH&PCB_20260304") (type "KiCad") (uri "${KIPRJMOD}/202003370_XIAO_RP2040_v1.3_SCH&PCB_20260304") (options "") (descr ""))
+)

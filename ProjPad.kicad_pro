@@ -662,13 +662,18 @@
       {
         "filename": "ProjPad.kicad_sch",
         "name": "ProjPad",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "4be547b0-6a94-4832-b7b5-9e186ebaa283"
       }
     ],
-    "used_designators": "",
+    "used_designators": "U1",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "4be547b0-6a94-4832-b7b5-9e186ebaa283",
+      "ProjPad"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
