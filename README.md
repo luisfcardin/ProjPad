@@ -3,7 +3,7 @@
 A nine-key USB macro pad with a rotary encoder for volume control,
 red LED backlighting, and a custom PCB built around a XIAO RP2040.
 
-**Status:** PCB design in progress. Firmware planned.
+**Status:** PCB design Finished. Firmware in progress.
 
 ![ProjPad PCB render](images/ProjPad.png)
 
@@ -11,9 +11,10 @@ red LED backlighting, and a custom PCB built around a XIAO RP2040.
 
 1. **Schematic** — I designed a 3×3 switch matrix and used a fourth
    column for the encoder's push button. Each red LED has its own
-   220 Ω resistor.
-2. **PCB layout** — Describe how you placed the switches, LEDs, and
-   encoder, then explain one routing decision you made.
+   220 Ω resistor so it only takes 3.2mA per LED.
+2. **PCB layout** — To keep fabrication costs down, I limited the board to 102 mm × 102 mm. That turned out to be a good fit for the nine switches in a 3×3 grid and the rotary encoder beside them. I placed one red SMD LED just below each switch so the light would show around the keycaps.
+
+I chose a four-layer PCB with one inner layer for ground and the other for +3.3 V. I used vias to connect each LED resistor’s supply pad to the inner power plane, which freed up space on the outer layers for the switch matrix and encoder signals. Where space allowed, I left extra clearance between traces and avoided long, closely spaced parallel runs to reduce coupling between signals.
 3. **Manufacturing** — Record the board revision you exported and
    what you checked before ordering.
 4. **Bring-up and testing** — Add what you verified on the assembled
@@ -24,4 +25,4 @@ red LED backlighting, and a custom PCB built around a XIAO RP2040.
 - [KiCad project and PCB layout](hardware/)
 - [Gerbers and assembly positions](manufacturing/)
 - [Bill of materials](BOM/)
-- [Firmware](firmware/)
+- [Firmware](Firmware/)
