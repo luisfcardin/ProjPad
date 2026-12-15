@@ -24,8 +24,8 @@ red LED backlighting, and a custom PCB built around a XIAO RP2040.
 
 Everything I used to make the Macro Pad:
 
-- **1× Seeed Studio XIAO RP2040** microcontroller module
-- **9× Cherry MX2A Blue (`MX2A-E1NW`)** switches, 5-pin PCB mount
+- **1× Seeed Studio XIAO RP2040**
+- **9× Cherry MX2A Blue (MX2A-E1NW)**
 - **9× 1U DSA-profile keycaps**, MX-compatible
 - **1× Alps Alpine `EC11E18244A5`** rotary encoder with push button
 - **10× `1N4148W` diodes**, SOD-123, one per key plus one for the encoder push button
