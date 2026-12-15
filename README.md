@@ -15,8 +15,9 @@ red LED backlighting, and a custom PCB built around a XIAO RP2040.
 2. **PCB layout** — To keep fabrication costs down, I limited the board to 102 mm × 102 mm. That turned out to be a good fit for the nine switches in a 3×3 grid and the rotary encoder beside them. I placed one red SMD LED just below each switch so the light would show around the keycaps.
 
     I chose a four-layer PCB with one inner layer for ground and the other for +3.3 V. I used vias to connect each LED resistor’s supply pad to the inner power plane, which freed up space on the outer layers for the switch matrix and encoder signals. Where space allowed, I left extra clearance between traces and avoided long, closely spaced parallel runs to reduce coupling between signals.
-4. **Manufacturing** — Record the board revision you exported and
-   what you checked before ordering.
+4. **Manufacturing** — I exported the Gerber and drill files for Rev 1.0 of my four-layer PCB from KiCad. Before placing the order, I ran KiCad’s design rule check (DRC) to check for unrouted connections and clearance issues. I also reviewed the Gerber preview to verify the board outline, mounting holes, and copper layers.
+
+JLCPCB fabricated the boards, and they’re on their way. Once they arrive, I’ll assemble the first board and test the LEDs, switch matrix, and rotary encoder.
 5. **Firmware**
 6. **Bring-up and testing** — Add what you verified on the assembled
    board once you have it.
