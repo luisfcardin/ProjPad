@@ -10,7 +10,7 @@ red LED backlighting, and a custom PCB built around a XIAO RP2040.
 ## Design process
 
 1. **Schematic** — I designed a 3×3 switch matrix and used a fourth
-   column for the encoder's push button. Each red LED has its own. 
+   column for the encoder's push button. Each red LED has its own. On the XIAO RP2040, I connected Rows 1–3 to D0, D1, and D2 and Columns 1–4 to D3, D10, D9, and D6, respectively. The encoder’s A and B signals connect to D8 and D7, respectively, and its common terminal connects to GND.
    220 Ω resistor so it only takes 3.2mA per LED.
 2. **PCB layout** — To keep fabrication costs down, I limited the board to 102 mm × 102 mm. That turned out to be a good fit for the nine switches in a 3×3 grid and the rotary encoder beside them. I placed one red SMD LED just below each switch so the light would show around the keycaps.
 
