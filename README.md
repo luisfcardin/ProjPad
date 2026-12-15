@@ -5,8 +5,7 @@ red LED backlighting, and a custom PCB built around a XIAO RP2040.
 
 **Status:** PCB design in progress. Firmware planned.
 
-<!-- Add the image line once you save your 3D render. -->
-![ProjPad PCB render](hardware/images/macropad-3d.png)
+![ProjPad PCB render](hardware/images/ProjPad.png)
 
 ## Design process
 
