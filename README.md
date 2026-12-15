@@ -5,7 +5,7 @@ red LED backlighting, and a custom PCB built around a XIAO RP2040.
 
 **Status:** PCB design in progress. Firmware planned.
 
-![ProjPad PCB render](hardware/images/ProjPad.png)
+![ProjPad PCB render](images/ProjPad.png)
 
 ## Design process
 
