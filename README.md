@@ -23,5 +23,5 @@ red LED backlighting, and a custom PCB built around a XIAO RP2040.
 
 - [KiCad project and PCB layout](hardware/)
 - [Gerbers and assembly positions](manufacturing/)
-- [Bill of materials](bom/)
+- [Bill of materials](BOM/)
 - [Firmware](firmware/)
