@@ -29,7 +29,7 @@ Everything I used to make the Macro Pad:
 - **9× 1U DSA-profile keycaps**
 - **1× Alps Alpine EC11E18244A5** rotary encoder with push button
 - **10× 1N4148W diodes**, SOD-123
-- **9× KT-0805G LEDs**, 0805 SMD
+- **9× KT-0805G LEDs**
 - **9× 0805W8F2200T5E resistors**
 
 ## Project files
