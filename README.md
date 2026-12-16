@@ -35,6 +35,7 @@ Everything I used to make the Macro Pad:
 ## Project files
 
 - [KiCad project and PCB layout](hardware/)
+- [Firmware](Firmware/)
 - [Gerbers and assembly positions](manufactory/)
 - [Bill of materials](BOM/)
-- [Firmware](Firmware/)
+
